@@ -12,7 +12,6 @@ Focus now: independent consulting — Spring Boot, React, PostgreSQL, Docker on 
 ## Public projects
 
 - [curso-linux](https://github.com/bytesofjose/curso-linux) — Linux course material, labs and setups.
-- [spring-lab](https://github.com/bytesofjose/spring-lab) — Spring notes and exercises.
 - [flipnlearn](https://github.com/bytesofjose/flipnlearn) — TypeScript flashcards app.
 - [todo](https://github.com/bytesofjose/todo) — Java todo app.
 - [java-notes](https://github.com/bytesofjose/java-notes) — Java study notes.

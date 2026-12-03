@@ -6,25 +6,18 @@ Focus now: independent consulting — Spring Boot, React, PostgreSQL, Docker on 
 
 ## Stack
 
-**Main:** Java 21, Spring Boot 4, TypeScript, React 19 / Next.js 16, PostgreSQL 16, Docker Compose
-**Also:** Python (FastAPI, Textual), Go (Bubble Tea), Rust (Ratatui), Flutter (Linux desktop), Bash
-**Infra:** Arch/Fedora Linux, CI/CD (Forgejo Actions), Nginx, Cloudflare Tunnels, Flyway, JPA
+**Main:** Java 21, Spring Boot, TypeScript, React / Next.js, PostgreSQL, Docker Compose
+**Also:** Python (FastAPI), Bash, Linux (Arch/Fedora), CI/CD (Forgejo Actions), Nginx
 
-## Key projects
+## Public projects
 
-- [omnierp](https://github.com/bytesofjose/omnierp) — consulting ERP. Spring Boot 4 + React. Clients, projects, warranties, tickets.
-- [cv-alpha](https://github.com/bytesofjose/cv-alpha) — ATS resume tailor. Next.js + Groq, PDF/DOCX in/out, ATS score.
-- [curso-linux](https://github.com/bytesofjose/curso-linux) — Linux course material. 70 videos, labs, setups.
-- [spring-lab](https://github.com/bytesofjose/spring-lab) — Spring notes and katas.
-- [prestamos-app](https://github.com/bytesofjose/prestamos-app) — loans manager. FastAPI + React, mobile-first.
-- [alfarol](https://github.com/bytesofjose/alfarol) — Flutter Navidrome player. 100% original code.
-- [guardarol](https://github.com/bytesofjose/guardarol) — YouTube audio library. Community tool.
-- [video-compressor](https://github.com/bytesofjose/video-compressor) — local video shrink. Community tool.
-
-## OSS
-
-- BookOrbit annotations dropdown contrast fix — repro + upstream issue (in progress).
-- Consulting starters (landing, stock-sales, CFDI mock) — templates for MX freelancers.
+- [curso-linux](https://github.com/bytesofjose/curso-linux) — Linux course material, labs and setups.
+- [spring-lab](https://github.com/bytesofjose/spring-lab) — Spring notes and exercises.
+- [flipnlearn](https://github.com/bytesofjose/flipnlearn) — TypeScript flashcards app.
+- [todo](https://github.com/bytesofjose/todo) — Java todo app.
+- [java-notes](https://github.com/bytesofjose/java-notes) — Java study notes.
+- [web](https://github.com/bytesofjose/web) — portfolio site.
+- [programacion-desde-cero](https://github.com/bytesofjose/programacion-desde-cero) — Python intro course.
 
 ## Stats
 

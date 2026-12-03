@@ -11,6 +11,7 @@ Focus now: independent consulting — Spring Boot, React, PostgreSQL, Docker on 
 
 ## Public projects
 
+- [programacion-desde-cero](https://github.com/bytesofjose/programacion-desde-cero) — Python intro course (YouTube complement).
 - [curso-linux](https://github.com/bytesofjose/curso-linux) — Linux course material, labs and setups.
 
 ## Stats

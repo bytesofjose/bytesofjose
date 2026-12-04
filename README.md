@@ -1,6 +1,6 @@
 # Jose Garcia — CS Engineer | Java/Spring + React
 
-Computer Science Engineer, 4+ years building and shipping backend-heavy products.
+Computer Science Engineer, 5+ years building and shipping backend-heavy products.
 IBM backend (CI/CD 2→5 deploys/month), freelance shops, hackathon lead 2000+ users.
 Focus now: independent consulting — Spring Boot, React, PostgreSQL, Docker on Linux.
 

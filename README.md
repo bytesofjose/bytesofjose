@@ -3,24 +3,25 @@ Computer Science Engineer, 5+ years building and shipping production ready syste
 
 ## Work experiencie
 **Java Full Stack Developer | Freelance — Dec 2024 – Present**
-End-to-end ERP + e-commerce for national agriculture client.
-Java 21, Spring Boot, React, PostgreSQL. Spring Security/JWT, REST APIs with DTO contracts, Docker Compose on AWS EC2.
+- End-to-end ERP + e-commerce for national agriculture client.
+- Java 21, Spring Boot, React, PostgreSQL. Spring Security/JWT, REST APIs with DTO contracts, Docker Compose on AWS EC2.
 
 **Java Full Stack Developer | IBM — Aug 2021 – Apr 2024 · Hybrid**
-Enterprise ERP for Supply Chain, 200+ integrated projects.
-Java 21 + Spring legacy migration, CI/CD on IBM Cloud (2→4 releases/month), CVE remediation + certs/secrets, cross-team code reviews.
+- Enterprise ERP for Supply Chain, 200+ integrated projects.
+- Java 21 + Spring legacy migration, CI/CD on IBM Cloud (2→4 releases/month), CVE remediation + certs/secrets, cross-team code reviews.
 
 **JavaScript Developer & Project Lead | Legion Hack — Jan 2021 – Jul 2021 · Remote**
-Discord bots for massive hackathons, first paying clients, 2000+ users.
-AWS EC2 + monitoring (>99% uptime), web MVP dashboard for community events.
+- Discord bots for massive hackathons, first paying clients, 2000+ users.
+- AWS EC2 + monitoring (>99% uptime), web MVP dashboard for community events.
 
-**Education:** BS Computer Science Engineering, Universidad de Guadalajara
-**Certificates:** C1 Advanced (EF SET)
+**Education & Certificates:** 
+- BS Degree on Computer Science Engineering, Universidad de Guadalajara
+- C1 Advanced (EF SET)
 
 ## Stack
 
-**Main:** Java 21, Spring Boot, TypeScript, React / Next.js, PostgreSQL, Docker Compose
-**Fallback:** Python (FastAPI), Bash, Linux (Arch/Fedora), CI/CD (Forgejo Actions), Nginx
+- **Main:** Java 21, Spring Boot, TypeScript, React / Next.js, PostgreSQL, Docker Compose
+- **Other tools:** Python (FastAPI), Bash, Linux (Arch/Fedora), CI/CD (Forgejo Actions), Nginx
 
 
 

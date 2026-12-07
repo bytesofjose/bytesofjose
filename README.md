@@ -42,8 +42,9 @@ Computer Science Engineer, 5+ years building and shipping production ready syste
 
 ## Contact
 
-- LinkedIn: [josegarcia-c](https://linkedin.com/in/josegarcia-c)
+- [LinkedIn](https://linkedin.com/in/josegarcia-c)
+- [Calendly](https://calendly.com/joeisdev)
 - Email: josegarcia.dev@gmail.com
 - Location: Jalisco, Mexico
-- Booking: [calendly.com/joeisdev](https://calendly.com/joeisdev)
+
 

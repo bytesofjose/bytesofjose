@@ -28,6 +28,7 @@ Computer Science Engineer, 5+ years building and shipping production ready syste
 ## Public projects
 
 - [alfadoro](https://github.com/bytesofjose/alfadoro) — TUI linux app that lets you run a Pomodoro on fullscreen mode.
+- [daily-digest](https://github.com/bytesofjose/daily-digest) — A plugin for Koreader that let you digest news from custom sources and convert them into EPUBs you can read on your e-reader.
 
 ## Notes and study material 
 

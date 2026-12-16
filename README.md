@@ -1,8 +1,8 @@
+<div align="center">
+
 # Jose Garcia
-> CS Engineer 👨🏽‍💻 ∙ Teaching CS to 62K+ on [YouTube 🎬](https://www.youtube.com/@bytesofjose) ∙ Ex-Big Tech
-
-Computer Science Engineer, 5+ years building and shipping production ready systems.
-
+Computer Science Engineer 👨🏽‍💻 ∙ Teaching CS to 62.3K+ on [YouTube 🎬](https://www.youtube.com/@bytesofjose) ∙ Ex-Big Tech
+</div>
 
 
 ## Popular projects

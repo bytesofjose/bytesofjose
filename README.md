@@ -5,8 +5,9 @@ Computer Science Engineer, 5+ years building and shipping production ready syste
 
 ## Work experiencie
 **Java Full Stack Developer | Freelance — Dec 2024 – Present**
-- End-to-end ERP + e-commerce for national agriculture client.
-- Java 21, Spring Boot, React, PostgreSQL. Spring Security/JWT, REST APIs with DTO contracts, Docker Compose on AWS EC2.
+> End-to-end ERP + e-commerce for national agriculture client.
+
+> Java 21, Spring Boot, React, PostgreSQL. Spring Security/JWT, REST APIs with DTO contracts, Docker Compose on AWS EC2.
 
 **Java Full Stack Developer | IBM — Aug 2021 – Apr 2024 · Hybrid**
 - Enterprise ERP for Supply Chain, 200+ integrated projects.
@@ -29,9 +30,9 @@ Computer Science Engineer, 5+ years building and shipping production ready syste
 
 ## Public projects
 
-- [alfadoro](https://github.com/bytesofjose/alfadoro) | TUI linux app that lets you run a Pomodoro on fullscreen mode.
-- [news-hub](https://github.com/bytesofjose/news-hub) | News Hub — RSS reader for KOReader with fetch, article cards, and reading-time.
-- [alfarol](https://github.com/bytesofjose/alfarol) | Desktop client that lets you play HI-FI songs from your self-hosted Navidrome server.
+- [Alfa Feed](https://github.com/bytesofjose/news-hub) | News Hub — RSS reader for KOReader with fetch, article cards, and reading-time.
+- [Alfadoro](https://github.com/bytesofjose/alfadoro) | TUI linux app that lets you run a Pomodoro on fullscreen mode.
+- [Alfarol](https://github.com/bytesofjose/alfarol) | Desktop client that lets you play HI-FI songs from your self-hosted Navidrome server.
 
 ## Notes and study material 
 

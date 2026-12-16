@@ -1,5 +1,6 @@
 # Jose Garcia
 > CS Engineer 👨🏽‍💻 ∙ Teaching CS to 62K+ on YouTube 🎬 ∙ Ex-Big Tech
+
 Computer Science Engineer, 5+ years building and shipping production ready systems.
 
 ## Work experiencie

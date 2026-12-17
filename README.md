@@ -7,7 +7,7 @@
 
 ## Popular projects
 
-- [Alfa Feed](https://github.com/bytesofjose/news-hub) | Koreader Plugin for manage your RSS feeds, you can add sources, sync and read your news with a clean & friendly user experience.
+- [AlfaFeed](https://github.com/bytesofjose/news-hub) | Koreader Plugin for manage your RSS feeds, you can add sources, sync and read your news with a clean & friendly user experience.
 - [Alfadoro](https://github.com/bytesofjose/alfadoro) | TUI linux app that lets you run a Pomodoro on fullscreen mode.
 - [Alfarol](https://github.com/bytesofjose/alfarol) | Desktop client that lets you play HI-FI songs from your self-hosted Navidrome server.
 - [curso-linux](https://github.com/bytesofjose/curso-linux) | My Linux course study material, labs and setups students can use to master it.
